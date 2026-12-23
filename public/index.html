@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Christmas story</title>
+<meta name="description" content="What Christmas is about from the Christian Bible: the birth of Jesus in six scenes, twelve Bible stories on a Christmas tree, Advent candles and falling snow.">
+<meta name="theme-color" content="#071535">
+<link rel="canonical" href="https://the-christmas-story.pages.dev/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website"><meta property="og:title" content="What Christmas is all about">
+<meta property="og:description" content="What Christmas is about from the Christian Bible: the birth of Jesus in six scenes, twelve Bible stories on a Christmas tree, Advent candles and falling snow.">
+<meta property="og:url" content="https://the-christmas-story.pages.dev/">
+<meta property="og:image" content="https://the-christmas-story.pages.dev/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+@font-face{font-family:'Grenze Gotisch';font-weight:500;font-style:normal;font-display:swap;src:url(/fonts/grenze-gotisch-latin-500-normal.woff2) format('woff2')}
+@font-face{font-family:'Grenze Gotisch';font-weight:600;font-style:normal;font-display:swap;src:url(/fonts/grenze-gotisch-latin-600-normal.woff2) format('woff2')}
+@font-face{font-family:'Alegreya Sans';font-weight:400;font-style:normal;font-display:swap;src:url(/fonts/alegreya-sans-latin-400-normal.woff2) format('woff2')}
+@font-face{font-family:'Alegreya Sans';font-weight:500;font-style:normal;font-display:swap;src:url(/fonts/alegreya-sans-latin-500-normal.woff2) format('woff2')}
+@font-face{font-family:'Alegreya Sans';font-weight:700;font-style:normal;font-display:swap;src:url(/fonts/alegreya-sans-latin-700-normal.woff2) format('woff2')}
+@font-face{font-family:'Alegreya Sans';font-weight:400;font-style:italic;font-display:swap;src:url(/fonts/alegreya-sans-latin-400-italic.woff2) format('woff2')}
+:root{color-scheme:dark;--navy:#0a1a40;--deep:#061230;--mid:#14306b;--snow:#f5f9ff;--ice:#c3d8f5;--red:#d3213a;--gold:#ffd98a}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px;background:var(--navy)}
+body{margin:0;background:linear-gradient(#071536,#0c2150 30%,#0a1a40 60%,#0d2558);color:var(--snow);font:400 17px/1.55 'Alegreya Sans',Candara,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:'Grenze Gotisch','Old English Text MT',Georgia,serif;font-weight:600;line-height:1.05;margin:0;text-wrap:balance}
+h2{font-size:clamp(36px,5vw,52px)}h3{font-size:30px}p{margin:.7em 0;max-width:66ch}
+a{color:var(--snow)}button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.band{padding:clamp(56px,8vw,110px) max(5vw,16px)}.in{max-width:1240px;margin:auto}.t{position:relative;z-index:2}
+blockquote{margin:1em 0 0;font-size:20px;line-height:1.4;font-style:italic;color:#fff;max-width:56ch}
+cite{display:block;font-style:normal;font-size:15px;color:var(--ice);margin-top:.35em}
+.lead{font-size:20px;color:var(--ice)}
+#snow{position:fixed;inset:0;width:100%;height:100%;z-index:1;pointer-events:none}
+svg{display:block}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style></head><body>
+<canvas id="snow" aria-hidden="true"></canvas>
+
+<style>
+nav{position:sticky;top:0;z-index:5;background:#071536e8;border-bottom:1px solid #ffffff26}
+nav .in{display:flex;gap:4px 22px;align-items:center;padding:6px max(5vw,16px);overflow-x:auto;max-width:1370px}
+nav a{flex:none;text-decoration:none;font-weight:500;min-height:44px;display:flex;align-items:center}
+nav a:hover{text-decoration:underline;text-underline-offset:5px}
+nav a:first-child{font:600 25px 'Grenze Gotisch',Georgia,serif;margin-right:auto}
+.hero{position:relative;min-height:min(calc(100svh - 57px),860px);overflow:hidden;display:flex}
+.hero>svg{position:absolute;inset:0;width:100%;height:100%}
+.hero .in{width:100%;padding:clamp(36px,7vh,90px) max(5vw,16px);max-width:1370px;margin:0 auto}
+.hero .t{width:52%;max-width:600px}
+h1{font-size:clamp(40px,6.4vw,76px)}
+.tree{position:absolute;aspect-ratio:.8;right:max(1vw,calc(50vw - 660px));bottom:1.5%;height:min(95%,62vw)}
+.tree canvas,.tree svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.ctl{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.ctl button{min-height:46px;padding:8px 18px;border-radius:24px;border:2px solid #ffffff8c;background:#0a1a40cc;font-weight:700}
+.ctl button:first-child{background:var(--red);border-color:var(--red)}
+.ctl button:hover{border-color:#fff}
+.g1{animation:tw 3.2s infinite}.g2{animation:tw 2.6s -1s infinite}.g3{animation:tw 3.8s -2s infinite}
+@keyframes tw{50%{opacity:.35}}
+@media(max-width:620px){.hero{display:block;min-height:0;padding-bottom:min(112vw,500px)}.hero .t{width:100%}.tree{height:min(112vw,490px);max-width:none;right:0;left:0;margin:auto;bottom:6px}.hero .in{padding-bottom:20px}}
+</style>
+<nav aria-label="Main"><div class="in"><a href="#top">The Christmas story</a><a href="#meaning">Meaning</a><a href="#birth">The birth</a><a href="#stories">Bible stories</a><a href="#advent">Advent</a><a href="#symbols">Symbols</a></div></nav>
+<header class="hero" id="top">
+<svg viewBox="0 0 1200 700" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><defs>
+<linearGradient id="sky" x2="0" y2="1"><stop stop-color="#050f2b"/><stop offset=".6" stop-color="#12306f"/><stop offset="1" stop-color="#3d68b0"/></linearGradient>
+<linearGradient id="sn" x2="0" y2="1"><stop stop-color="#eaf3ff"/><stop offset="1" stop-color="#8fb1e2"/></linearGradient>
+<linearGradient id="sn2" x2="0" y2="1"><stop stop-color="#a9c4ec"/><stop offset="1" stop-color="#5c84c4"/></linearGradient>
+<radialGradient id="gl"><stop stop-color="#fff6d8"/><stop offset=".25" stop-color="#ffe3a0" stop-opacity=".65"/><stop offset="1" stop-color="#ffd98a" stop-opacity="0"/></radialGradient></defs>
+<path fill="url(#sky)" d="M0 0h1200v700H0z"/><g id="stars" fill="#fff"></g>
+<path fill="#2a4f97" d="M0 540C120 490 210 500 330 530S600 470 760 520s300-30 440 10v180H0z"/>
+<path fill="url(#sn2)" d="M0 585C160 530 330 560 480 575S880 530 1200 580v130H0z"/>
+<g id="town"></g>
+<path fill="url(#sn)" d="M0 640C180 600 380 655 620 630S1000 600 1200 640v70H0z"/></svg>
+<div class="tree" id="heroTree"></div>
+<div class="in"><div class="t"><h1>What Christmas is all about</h1>
+<p class="lead">Beneath the snow, the lights and the tree is one event: God sent his Son into the world, born as a baby in Bethlehem.</p>
+<blockquote>For there is born to you today, in David’s city, a Savior, who is Christ the Lord.<cite>Luke 2:11</cite></blockquote>
+<p id="count" style="font-weight:700;margin-top:1.1em"></p><div class="ctl"><button id="song" aria-pressed="false">Play Silent Night</button><button id="flakes">Snow: steady</button><button id="lights">Lights: coloured</button></div>
+</div></div>
+</header>
+
+<style>
+#meaning{text-align:left}.three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:40px;margin-top:44px}
+.white{margin-top:56px;padding-top:44px;display:grid;grid-template-columns:auto minmax(0,1fr);gap:clamp(20px,5vw,64px);align-items:center}
+.white svg{width:clamp(110px,22vw,260px)}
+.white blockquote{font:500 clamp(28px,4.2vw,46px)/1.12 'Grenze Gotisch',Georgia,serif;margin:0;max-width:20ch}.white cite{font:400 16px 'Alegreya Sans',sans-serif}
+@media(max-width:760px){.three{grid-template-columns:1fr;gap:26px}}
+</style>
+<section class="band" id="meaning"><div class="in t"><h2>God came near</h2>
+<p class="lead">Christians believe the child in the manger is the eternal Son of God, who became human to bring people back to God. Everything else at Christmas points to that.</p>
+<div class="three">
+<div><h3>A promise kept</h3><p>For centuries the prophets spoke of a king from David’s family who would bring peace without end.</p><blockquote>For a child is born to us. A son is given to us.<cite>Isaiah 9:6</cite></blockquote></div>
+<div><h3>God with us</h3><p>God did not stay distant. In Jesus he shared our birth, hunger, work, friendship, grief and death.</p><blockquote>The Word became flesh, and lived among us.<cite>John 1:14</cite></blockquote></div>
+<div><h3>A Saviour given</h3><p>The name Jesus means “the Lord saves”. He was born so that sins could be forgiven and death defeated.</p><blockquote>It is he who shall save his people from their sins.<cite>Matthew 1:21</cite></blockquote></div></div>
+<div class="white"><svg viewBox="-100 -100 200 200" id="crystal" aria-hidden="true"></svg><div><blockquote>Though your sins are as scarlet, they shall be as white as snow.<cite>Isaiah 1:18</cite></blockquote><p>The Bible’s own picture of forgiveness is fresh snow: everything covered, everything clean.</p></div></div>
+</div></section>
+
+<style>
+#birth{background:linear-gradient(#0000,#050f2b99 12%,#050f2b99 88%,#0000)}
+.sc{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(24px,4vw,60px);align-items:center;margin-top:clamp(56px,7vw,90px)}
+.sc:nth-of-type(even) figure{order:2}.sc:nth-of-type(even){grid-template-columns:minmax(0,5fr) minmax(0,7fr)}
+figure{margin:0;position:relative}figure>svg:first-child{width:100%;border-radius:6px 6px 0 0}
+.cap{position:absolute;left:-2%;width:104%;top:-22px;height:58px}.sill{position:absolute;left:-3%;width:106%;bottom:-16px;height:34px}
+.sc h3{font-size:clamp(30px,3.6vw,40px)}
+@media(max-width:760px){.sc,.sc:nth-of-type(even){grid-template-columns:minmax(0,1fr)}.sc:nth-of-type(even) figure{order:0}}
+</style>
+<section class="band" id="birth"><div class="in"><div class="t"><h2>The birth of Jesus Christ</h2><p class="lead">Told in the Gospels of Matthew and Luke, about two thousand years ago under the Roman emperor Caesar Augustus.</p></div>
+<div id="scenes"></div></div></section>
+
+<style>
+.jt{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(20px,4vw,56px);margin-top:36px}
+.jt .tree{position:sticky;top:80px;height:auto;width:100%;max-width:none;right:auto;bottom:auto;max-height:calc(100vh - 100px)}
+.orn{position:absolute;width:15%;aspect-ratio:1;min-width:44px;transform:translate(-50%,-50%);padding:0;border:0;background:none;z-index:2;border-radius:50%;transition:transform .2s}
+.orn:hover,.orn.on{transform:translate(-50%,-50%) scale(1.22);z-index:3}
+.orn svg{position:static}
+#list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:34px 30px;align-content:start}
+#list article{display:grid;grid-template-columns:84px minmax(0,1fr);gap:16px;padding:10px;border-radius:14px;transition:background .3s}
+#list article.on{background:#d3213a}#list article.on cite,#list article.on small{color:#fff}
+#list h3{font-size:26px}#list p{margin:.35em 0;font-size:16px;line-height:1.42}#list small{font-size:15px;color:var(--ice)}
+@media(max-width:1020px){#list{grid-template-columns:1fr;gap:18px}}
+@media(max-width:700px){.jt{grid-template-columns:minmax(0,1fr)}.jt .tree{position:relative;top:0;max-width:440px;margin:auto;max-height:none}}
+</style>
+<section class="band" id="stories"><div class="in"><div class="t"><h2>Twelve Bible stories on one tree</h2>
+<p class="lead">A Jesse tree is an old Advent custom. Each ornament is a story that leads towards Jesus, named after Jesse, the father of King David. Choose an ornament to find its story.</p></div>
+<div class="jt"><div><div class="tree" id="jesse"></div></div><div id="list" class="t"></div></div></div></section>
+
+<style>
+#advent{background:linear-gradient(#0000,#7c1226 14%,#7c1226 86%,#0000);padding-block:clamp(110px,14vw,180px)}
+#cand{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px;margin-top:20px;align-items:end}
+#cand button{background:none;border:0;padding:0;width:100%;border-radius:12px}#cand svg{width:100%;max-width:170px;margin:auto;overflow:visible}
+#cand h3{text-align:center;font-size:clamp(23px,3vw,32px)}#cand p{text-align:center;font-size:16px;margin:.3em auto}
+.fl{transform-origin:60px 78px;animation:fl 1.7s infinite alternate ease-in-out}.off .fl{display:none}
+@keyframes fl{30%{transform:scale(.94,1.05) skewX(2deg)}70%{transform:scale(1.04,.95) skewX(-2deg)}}
+@media(max-width:700px){#cand{grid-template-columns:1fr;gap:6px}#cand>div{display:grid;grid-template-columns:96px minmax(0,1fr);column-gap:18px;align-items:center}#cand button{grid-row:1/3}#cand h3,#cand p{text-align:left;margin-inline:0}#cand h3{align-self:end}#cand p{align-self:start}}
+</style>
+<section class="band" id="advent"><div class="in t"><h2>Light in the darkness</h2><p class="lead" style="color:#fff">Advent means “coming”. On the four Sundays before Christmas many churches light a candle, then a white one on Christmas Day for Christ. <span id="advNote"></span></p>
+<div id="cand"></div><blockquote style="margin-top:34px">The light shines in the darkness, and the darkness hasn’t overcome it.<cite style="color:#fff">John 1:5</cite></blockquote></div></section>
+
+<style>
+#sym{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:44px 40px;margin-top:40px}#sym svg{width:120px;height:120px;margin-bottom:12px}
+@media(max-width:860px){#sym{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:480px){#sym{grid-template-columns:1fr}}
+.say{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:30px 60px;margin-top:clamp(70px,9vw,120px)}
+.say dl{margin:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:26px 40px}dt{font-weight:700;font-size:20px}dd{margin:.2em 0 0}
+@media(max-width:760px){.say{grid-template-columns:1fr}}@media(max-width:480px){.say dl{grid-template-columns:1fr}}
+footer{position:relative;padding:60px max(5vw,16px) 240px;text-align:center;overflow:hidden}
+footer h2{font-size:clamp(34px,5vw,52px);max-width:22ch;margin:auto}footer p{margin:1em auto}
+footer>svg{position:absolute;left:0;bottom:0;width:100%;height:190px}
+</style>
+<section class="band" id="symbols"><div class="in t"><h2>What the decorations point to</h2><p class="lead">Most of these are later Christian customs, not commands in the Bible. They are ways of remembering the story.</p><div id="sym"></div>
+<div class="say"><div><h2>What the Bible leaves unsaid</h2><p>The pictures on this page follow tradition where the text is silent.</p></div>
+<dl><div><dt>The date</dt><dd>No Gospel gives one. The church in Rome was marking 25 December by the fourth century.</dd></div>
+<div><dt>Three wise men</dt><dd>Matthew names three gifts, but never says how many visitors brought them, or calls them kings.</dd></div>
+<div><dt>The same night</dt><dd>The shepherds came that night. The wise men came later, to a house (Matthew 2:11).</dd></div>
+<div><dt>Donkey, ox and innkeeper</dt><dd>None is mentioned. The manger, a feeding trough, is why we picture animals.</dd></div></dl></div>
+</div></section>
+<footer><div class="t"><h2>Glory to God in the highest, on earth peace, good will toward men.</h2><p>Luke 2:14</p>
+<p>Read it for yourself: Luke 1 and 2, Matthew 1 and 2, John 1:1 to 18.</p><p style="font-size:15px;color:var(--ice)">Bible quotations are from the World English Bible, which is in the public domain. Some are shortened.</p></div>
+<svg viewBox="0 0 1200 190" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><g id="wood"></g><path fill="url(#sn2)" d="M0 110C200 70 380 130 600 105S1000 80 1200 115v80H0z"/><path fill="url(#sn)" d="M0 150C250 105 480 165 760 140s320-20 440 5v50H0z"/></svg></footer>
+
+<script>{
+const $=s=>document.querySelector(s),R=(s=>()=>(s=(s*16807)%2147483647)/2147483647)(77),calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const rng=(n,f)=>Array.from({length:n},(_,i)=>f(i)).join('');
+const stars=(n,w,h)=>rng(n,()=>`<circle cx="${(R()*w).toFixed(0)}" cy="${(R()*h).toFixed(0)}" r="${(.5+R()*1.3).toFixed(1)}" opacity="${(.4+R()*.6).toFixed(1)}"/>`);
+const star4=(x,y,r,f='#fff3c9')=>`<circle cx="${x}" cy="${y}" r="${r*1.5}" fill="url(#gl)"/><path fill="${f}" d="M${x} ${y-r}Q${x+r*.07} ${y-r*.07} ${x+r*.62} ${y}Q${x+r*.07} ${y+r*.07} ${x} ${y+r*1.7}Q${x-r*.07} ${y+r*.07} ${x-r*.62} ${y}Q${x-r*.07} ${y-r*.07} ${x} ${y-r}Z"/>`;
+// town of flat-roofed houses
+const town=(x,y,s,wall='#6f86b8',roof='#e6f0ff')=>`<g transform="translate(${x} ${y}) scale(${s})">`+[[0,40,34],[30,58,30],[56,36,40],[92,70,26],[114,48,36],[146,62,30],[172,38,42],[210,50,30]].map(([a,h,w],i)=>`<path fill="${i%2?wall:'#58709f'}" d="M${a} 0v${-h}h${w}V0z"/><path fill="#0003" d="M${a+w*.65} 0v${-h}h${w*.35}V0z"/>${i==3?`<path fill="${wall}" d="M${a} ${-h}a13 13 0 0126 0z"/><path fill="${roof}" d="M${a} ${-h}a13 13 0 0126 0q-13-9-26 0z"/>`:`<path fill="${roof}" d="M${a-2} ${-h+2}q${w/2} -9 ${w+4} 0z"/>`}<path fill="#ffd98a" d="M${a+7} ${-h+22}v-8a4 4 0 018 0v8z"/>${i%3?'':`<path fill="#ffd98a" d="M${a+20} 0v-10a4 4 0 018 0v10z"/>`}`).join('')+'</g>';
+$('#stars').innerHTML=stars(150,1200,470);$('#town').innerHTML=town(60,612,1.15)+town(330,600,.7);
+$('#wood').innerHTML=rng(34,i=>{const x=i*37+R()*20,h=60+R()*70,b=130-R()*15;return `<path fill="${i%2?'#123d3b':'#0d2f35'}" d="M${x} ${b-h}l${h*.3} ${h}h${-h*.6}z"/><path fill="#dbe9ff" d="M${x} ${b-h}l${h*.11} ${h*.37}q${-h*.05} -6 ${-h*.1} 0q${-h*.06} -8 ${-h*.12} 0z"/>`});
+$('#crystal').innerHTML=rng(6,i=>`<g transform="rotate(${i*60})" stroke="#f5f9ff" stroke-width="5" stroke-linecap="round" fill="none"><path d="M0 0V-92M0-38l-20-17M0-38l20-17M0-60l-17-15M0-60l17-15M0-78l-9-9M0-78l9-9"/><path stroke="#c3d8f5" stroke-width="3" d="M0-22L19-11"/></g>`);
+
+// ---- Christmas tree, painted needle by needle
+const N=6,half=t=>{const k=t*N%1,b=Math.floor(t*N)/N;return .035+(b*.62+(t-b)*1.25)*.60*(1-.0*k)};
+function tree(el,big){const cv=document.createElement('canvas'),W=880,H=1100;cv.width=W;cv.height=H;el.append(cv);const c=cv.getContext('2d'),top=90,bot=985,cx=W/2;
+ const g0=c.createRadialGradient(cx,1010,10,cx,1010,380);g0.addColorStop(0,'#0a1f4d99');g0.addColorStop(1,'#0a1f4d00');c.save();c.translate(0,808);c.scale(1,.2);c.fillStyle=g0;c.fillRect(0,600,W,800);c.restore();
+ const tg=c.createLinearGradient(cx-30,0,cx+30,0);tg.addColorStop(0,'#7a4a2b');tg.addColorStop(1,'#2e1a12');c.fillStyle=tg;c.fillRect(cx-28,930,56,100);
+ c.lineCap='round';c.fillStyle='#0a2f22';c.beginPath();c.moveTo(cx,top);for(let k=1;k<=60;k++)c.lineTo(cx+half(k/60.1)*W*.7,top+k/60*(bot-top));for(let k=60;k>0;k--)c.lineTo(cx-half(k/60.1)*W*.7,top+k/60*(bot-top));c.fill();
+ for(let r=44;r>=0;r--){const t=r/44,y=top+t*(bot-top),w=half(Math.min(t,.999))*W*.92,n=8+Math.round(t*26);
+  for(let i=0;i<n;i++){const u=(i+R())/n*2-1,s=Math.sin(u*1.57),L=w*s*(.9+R()*.18),dy=(1-Math.abs(s))*24+14+R()*16,ns=Math.max(5,Math.abs(L)/8|0);
+   for(let k=1;k<=ns;k++){const q=k/ns,x=cx+L*q,yy=y+dy*q*q+4,lit=.25+q*.5+(s<0?.14:0)+(R()-.5)*.2,l=9+18*lit;
+    c.strokeStyle=`hsl(${152-lit*16} ${48+lit*8}% ${7+lit*22}%)`;c.lineWidth=2.3;const d=Math.sign(L)||1;
+    c.beginPath();c.moveTo(x,yy);c.lineTo(x+d*l*.6,yy+l*.75);c.moveTo(x,yy);c.lineTo(x+d*l*.95,yy-l*.05);c.moveTo(x,yy);c.lineTo(x-d*l*.1,yy+l);c.stroke();
+    if(q>.62&&R()<.34){c.strokeStyle=R()<.5?'#f5f9ff':'#cfe0f8';c.lineWidth=3+R()*4;c.beginPath();c.moveTo(x-4,yy-2);c.lineTo(x+d*l*.6,yy-1+R()*3);c.stroke()}}}}
+ // garland and baubles
+ const pts=[],cols=['#d3213a','#e9f1ff','#2f6fd6','#e2a93b','#b3122b'];
+ for(let g=0;g<6;g++){const t=.15+g*.155,w=half(t)*W*.84,y=top+t*(bot-top);c.strokeStyle='#ffe3a0';c.lineWidth=3.5;c.setLineDash([.1,8]);c.beginPath();for(let k=0;k<=30;k++){const q=k/30*2-1;c.lineTo(cx+w*q,y+26+34*(1-q*q)*(.5+t)-q*16)}c.stroke();c.setLineDash([]);
+  const m=3+g*2;for(let k=0;k<m;k++){const q=((k+.5)/m*2-1)*.94;pts.push([cx+w*q,y+26+34*(1-q*q)*(.5+t)-q*16,g+k])}
+  if(big)for(let k=0;k<2+g;k++){const q=((k+.5)/(2+g)*2-1)*.86,x=cx+w*q,yy=y+78+20*(1-q*q),r=13+t*9,f=c.createRadialGradient(x-r*.35,yy-r*.4,1,x,yy,r*1.1);const col=cols[(k+g*2)%5];f.addColorStop(0,'#fff');f.addColorStop(.25,col);f.addColorStop(1,'#1a0716');c.fillStyle='#d9b25c';c.fillRect(x-4,yy-r-6,8,8);c.fillStyle=f;c.beginPath();c.arc(x,yy,r,0,7);c.fill()}}
+ // gifts
+ if(big)[[250,95,75,'#d3213a','#fff'],[350,70,105,'#e9f1ff','#d3213a'],[520,120,70,'#2f6fd6','#fff'],[640,72,95,'#b3122b','#ffe3a0'],[160,80,55,'#e2a93b','#b3122b']].forEach(([x,w,h,a,b])=>{const y=1062;c.fillStyle=a;c.fillRect(x,y-h,w,h);c.fillStyle='#0003';c.fillRect(x+w*.7,y-h,w*.3,h);c.fillStyle=b;c.fillRect(x+w*.42,y-h,w*.16,h);c.fillStyle=a;c.fillRect(x-5,y-h-4,w+10,18);c.fillStyle='#0002';c.fillRect(x-5,y-h+11,w+10,4);c.fillStyle=b;c.fillRect(x+w*.42,y-h-4,w*.16,18);for(const d of[-1,1]){c.beginPath();c.ellipse(x+w/2+d*15,y-h-13,16,8,d*-.5,0,7);c.fill()}c.fillStyle='#f5f9ff';c.beginPath();c.ellipse(x+w*.3,y-h-3,w*.27,6,0,0,7);c.fill()});
+ el.insertAdjacentHTML('beforeend',`<svg viewBox="0 0 ${W} ${H}" aria-hidden="true">${[0,1,2].map(j=>`<g class="lt g${j+1}">${pts.filter(p=>p[2]%3==j).map(([x,y],i)=>`<circle cx="${x.toFixed(0)}" cy="${y.toFixed(0)}" r="24" class="b${(i+j)%4}" opacity=".32"/><circle cx="${x.toFixed(0)}" cy="${y.toFixed(0)}" r="7.5" class="b${(i+j)%4}"/><circle cx="${x.toFixed(0)}" cy="${y.toFixed(0)}" r="3.5" fill="#fff"/>`).join('')}</g>`).join('')}${star4(cx,86,big?92:74)}</svg>`)}
+const lc=document.createElement('style');document.head.append(lc);const modes=[['coloured',['#ff5468','#ffd36b','#6db4ff','#7ff0a4']],['warm white',['#ffe2a3','#ffe2a3','#ffedc4','#ffe2a3']],['off',null]];let lm=0;
+const setL=()=>{const [n,a]=modes[lm];lc.textContent=a?a.map((x,i)=>`.b${i}{fill:${x}}`).join(''):'.lt{display:none}';$('#lights').textContent='Lights: '+n};setL();$('#lights').onclick=()=>{lm=(lm+1)%3;setL()};
+tree($('#heroTree'),1);tree($('#jesse'),0);
+
+// ---- figures
+const sk=['#b97f58','#a06a45','#8a5636','#c58f68'];
+const head=(x,y,v,o)=>`<g transform="translate(${x} ${y})">${o.halo?`<circle r="19" cy="-2" fill="#ffe9b0" opacity=".45"/><circle r="17" cy="-2" fill="none" stroke="#ffe9b0" stroke-width="1.6"/>`:''}${o.wing?`<path fill="#6b4226" d="M-10 2C-13-15 10-16 10 0L8 8h-16z"/>`:`<path fill="${v}" d="M-11 1C-12-16 11-16 11 0C12 12 15 20 16 28H-17C-15 20-12 12-11 1Z"/><path fill="#0002" d="M-11 1C-10 12-13 20-17 28h9C-8 18-8 8-6-7Z"/>`}<ellipse cx="2.5" cy="1" rx="7" ry="8.5" fill="${sk[o.k||0]}"/>${o.beard?`<path fill="${o.beard}" d="M-4.5 3Q2 6 9.5 2Q10 13 3 16Q-4 12-4.5 3Z"/>`:''}<path stroke="#2a1710" stroke-width="1.2" fill="none" stroke-linecap="round" d="M3 0q1.5 1 3 0M-2.200 0q1.300 1 2.500 0"/>${o.crown?`<path fill="#ffd36b" d="M-10-8l-1-12 6 5 5-8 6 8 6-5-2 12z"/>`:o.wing?'':`<path stroke="${o.band||'#fff6'}" stroke-width="2.400" fill="none" d="M-9-7Q1-13 10-6"/>`}</g>`;
+const fig=(x,y,s,r,v,o={})=>`<g transform="translate(${x} ${y}) scale(${(o.flip?-1:1)*s} ${s})">${o.staff?`<path stroke="#6b4226" stroke-width="3" fill="none" stroke-linecap="round" d="M23 0V-92q0-12 9-12q8 0 7 9"/>`:''}${o.kneel?`<path fill="${r}" d="M-30 0C-32-14-20-22-15-32C-13-50-8-60 1-61C12-60 15-46 14-34C20-22 27-10 27 0Z"/><path fill="#0003" d="M-30 0C-32-14-20-22-15-32Q-6-14 0 0Z"/>${head(3,-68,v,o)}<path stroke="${r}" stroke-width="10" stroke-linecap="round" d="M1-45L18-38"/><path stroke="#0002" stroke-width="10" stroke-linecap="round" d="M1-45L18-38"/><circle cx="23" cy="-38" r="4" fill="${sk[o.k||0]}"/>`:`<path fill="${r}" d="M-22 0C-24-30-18-64-10-76Q0-82 10-76C18-62 23-30 22 0Q0 5-22 0Z"/><path fill="#0003" d="M-22 0C-24-30-18-64-10-76Q-9-36-7 2Q-15 2-22 0Z"/><path fill="${o.sash||'#fff5'}" d="M-15.500-46Q0-41 16-46l.8 5Q0-36-16.500-41Z"/>${head(0,-88,v,o)}<path stroke="${r}" stroke-width="10" stroke-linecap="round" d="M2-65L20-52"/><path stroke="#0002" stroke-width="10" stroke-linecap="round" d="M2-65L20-52"/><circle cx="24" cy="-51" r="4.200" fill="${sk[o.k||0]}"/>`}${o.gift||''}</g>`;
+const angel=(x,y,s,flip)=>`<g transform="translate(${x} ${y}) scale(${flip?-s:s} ${s})"><circle cy="-52" r="86" fill="url(#gl)" opacity=".75"/><path fill="#fff" d="M-6-66C-30-112-66-112-76-96C-70-66-46-40-8-40Z"/><path fill="#d6e5fb" d="M-6-62C-34-84-58-88-72-84C-60-58-36-42-8-40Z"/><path fill="#eef5ff" d="M8-66C24-106 50-108 60-94C54-66 38-44 8-42Z"/></g>`+fig(x,y,s,'#fffaf0','',{wing:1,halo:1,flip,sash:'#ffd36b',k:3});
+const baby=(x,y,s)=>`<g transform="translate(${x} ${y}) scale(${s})"><circle r="70" fill="url(#gl)"/><path fill="#fff" d="M-20 6Q-24-8-8-9Q14-10 24 2Q20 11 0 11Q-14 11-20 6Z"/><path stroke="#b9cdec" stroke-width="1.500" fill="none" d="M-4-9l6 20M6-8l6 18"/><circle cx="-15" cy="-3" r="7.500" fill="${sk[0]}"/><path stroke="#2a1710" fill="none" d="M-18-3q1.200 1 2.400 0M-14-3q1.200 1 2.400 0"/></g>`;
+const manger=(x,y,s)=>`<g transform="translate(${x} ${y}) scale(${s})"><path stroke="#5b3620" stroke-width="7" stroke-linecap="round" d="M-34 0L34-42M34 0L-34-42"/><path fill="#8a5a34" d="M-44-46h88l-12 26h-64z"/><path fill="#5b3620" d="M-38-34h76l-3 6h-70z"/><path fill="#e6c36a" d="M-48-44Q-30-60 0-56T48-44Q20-38 0-40T-48-44Z"/><path stroke="#e6c36a" stroke-width="2" d="M-40-44l-10 10M-20-42l-6 12M22-42l8 12M40-44l10 8"/></g>`+baby(x,y-54*s,s);
+const sheep=(x,y,s,f)=>`<g transform="translate(${x} ${y}) scale(${f?-s:s} ${s})"><path stroke="#8b7f94" stroke-width="4" d="M-12-10V0M-5-8V0M8-8V0M14-10V0"/><path fill="#f0f4fb" d="M-20-14a8 8 0 013-13a9 9 0 0114-5a9 9 0 0114 1a8 8 0 0110 9a8 8 0 01-4 12a8 8 0 01-12 2a9 9 0 01-14 0a8 8 0 01-11-6z"/><path fill="#8b7f94" d="M18-28q12-2 13 6q0 6-7 6q-8-2-6-12z"/><path stroke="#8b7f94" stroke-width="4" stroke-linecap="round" d="M19-26l-5 4"/></g>`;
+const donkey=(x,y,s,c='#7d7687')=>`<g transform="translate(${x} ${y}) scale(${s})"><path stroke="#5c5668" stroke-width="7" stroke-linecap="round" d="M-30-34L-26-2M26-34L20-2"/><path stroke="${c}" stroke-width="8" stroke-linecap="round" d="M-36-36L-40-2M34-36L38-2M-44-52q-10 12-6 26"/><path fill="${c}" d="M-46-46C-48-66-20-64 0-62C20-62 26-66 36-82L48-96L62-84L76-70Q78-62 68-62L54-68C50-54 48-40 38-34C10-26-24-26-40-34Z"/><path fill="${c}" d="M46-90C38-104 40-114 44-118C52-110 54-100 54-90Z"/><path fill="#5c5668" d="M50-90C50-106 56-114 60-116C64-106 60-96 58-88ZM22-62Q32-68 40-90L45-92Q42-70 30-60Z"/><circle cx="60" cy="-80" r="2" fill="#111"/></g>`;
+const camel=(x,y,s,rug)=>`<g transform="translate(${x} ${y}) scale(${s})"><path stroke="#8d6540" stroke-width="6" stroke-linecap="round" d="M-24-48L-20-2M22-48L16-2"/><path stroke="#b98a5a" stroke-width="7" stroke-linecap="round" d="M-32-50L-38-2M28-50L34-2M-42-62q-7 12-4 26"/><path fill="#b98a5a" d="M-44-56C-46-76-26-76-18-80C-10-104 8-104 14-80C28-78 34-70 42-62C52-60 54-76 54-94C54-108 62-114 72-112L84-104Q88-96 78-96L68-98C68-76 66-50 44-46C16-40-24-40-38-46Z"/><path fill="${rug}" d="M-20-82Q-2-104 18-80L22-54Q0-48-22-54Z"/><path stroke="#ffd36b" stroke-width="2.500" stroke-dasharray="2 4" d="M-22-54Q0-48 22-54" fill="none"/><circle cx="70" cy="-105" r="1.800" fill="#111"/></g>`;
+const J='#8a5a34',M='#2f6fd6',W='#e9f1ff';
+const sky=(a,b,n=60)=>`<path fill="${a}" d="M0 0h640v400H0z"/><path fill="${b}" opacity=".55" d="M0 190Q320 120 640 200v200H0z"/><g fill="#fff">${stars(n,640,230)}</g>`;
+const hill=(y,c,d=20)=>`<path fill="${c}" d="M0 ${y}C150 ${y-d} 260 ${y+d} 400 ${y}S580 ${y-d} 640 ${y}V400H0z"/>`;
+const S=[
+['The angel visits Mary','Gabriel comes to a young woman in Nazareth, in Galilee, who is engaged to a carpenter named Joseph. He tells her she will have a child by the power of the Holy Spirit. She is afraid, and she says yes.','You will conceive in your womb and give birth to a son, and shall name him ‘Jesus.’','Luke 1:31',
+`<path fill="#3a2f55" d="M0 0h640v400H0z"/><path fill="#4b3d69" d="M0 0h440v310H0z"/><path fill="#2a2144" d="M0 310h640v90H0z"/><path fill="#352a50" d="M0 310h640l-60 26H60z"/><path fill="#0d2358" d="M470 270V130a55 55 0 01110 0v140z"/><g fill="#fff"><circle cx="500" cy="130" r="1.800"/><circle cx="545" cy="110" r="1.500"/><circle cx="555" cy="170" r="2"/><circle cx="515" cy="190" r="1.300"/></g>${star4(530,142,20)}<path fill="none" stroke="#6b5a8c" stroke-width="12" d="M470 270V130a55 55 0 01110 0v140z"/><path fill="#ffe9b0" opacity=".16" d="M60 0h210L440 400H130z"/><path fill="#ffe9b0" opacity=".14" d="M120 0h90L330 400H190z"/>${angel(215,340,2)}<ellipse cx="440" cy="362" rx="80" ry="10" fill="#0004"/>${fig(440,362,2,M,W,{kneel:1,flip:1,halo:1})}<path fill="#a9603c" d="M556 360q-14-30 0-48h20q14 18 0 48z"/><path stroke="#fff" stroke-width="4" fill="none" d="M566 312V262M566 292l-12-10M566 280l12-10"/><g fill="#fff"><circle cx="566" cy="258" r="8"/><circle cx="552" cy="279" r="6"/><circle cx="580" cy="267" r="6"/></g>`],
+['The road to Bethlehem','Caesar Augustus orders a census. Joseph belongs to the family of King David, so he and Mary, close to giving birth, travel south to David’s town. The prophet Micah had named it long before.','But you, Bethlehem Ephrathah, being small among the clans of Judah, out of you one will come out to me that is to be ruler in Israel.','Micah 5:2',
+`${sky('#0b1f52','#2b539f')}<circle cx="110" cy="80" r="60" fill="url(#gl)" opacity=".5"/><circle cx="110" cy="80" r="26" fill="#fdf6dc"/><circle cx="101" cy="74" r="5" fill="#e6dcb8"/><circle cx="118" cy="90" r="4" fill="#e6dcb8"/>${hill(235,'#2c4d8d',24)}${town(430,246,.85)}${hill(280,'#1f3b75',26)}<path fill="#c9d9f2" opacity=".55" d="M250 400C330 340 560 320 520 262h16C590 320 460 340 420 400z"/>${hill(345,'#15295a',14)}<ellipse cx="250" cy="372" rx="130" ry="10" fill="#0005"/>${donkey(240,370,1.700)}${fig(236,300,1.350,M,W,{kneel:1,halo:1})}${fig(420,374,1.750,J,'#d8c49a',{staff:1,beard:'#3a2318',k:1})}<path stroke="#e6c36a" stroke-width="2.500" fill="none" d="M362 250q24 34 50 22"/>`],
+['Born in a humble place','There is no room for them. Mary gives birth, wraps her son in cloth, and lays him in an animal’s feeding trough. The King of kings begins his life without a bed.','She wrapped him in bands of cloth, and laid him in a feeding trough, because there was no room for them in the inn.','Luke 2:7',
+`${sky('#0b1f52','#234789')}${hill(300,'#1b3569')}<path fill="#ffe9b0" opacity=".2" d="M320 40L200 400h240z"/><path fill="#3b2417" d="M112 150L320 62L528 150V372H112z"/><path fill="#54331f" d="M130 158L320 80L510 158V372H130z"/><path stroke="#3b2417" stroke-width="3" d="M190 134V372M250 110V372M320 80V372M390 110V372M450 134V372"/><circle cx="320" cy="290" r="185" fill="url(#gl)" opacity=".6"/><path fill="#7a4b2b" d="M112 150h18v222h-18zM510 150h18v222h-18z"/><path fill="#8a5a34" d="M84 164L320 56L556 164l-8 14L320 76L92 178z"/><path fill="#f5f9ff" d="M80 164C150 126 250 82 320 44C390 82 490 126 560 164C540 166 530 158 510 154C460 140 380 96 320 68C260 96 170 146 130 154C110 158 100 166 80 164Z"/><path fill="#c79a4e" d="M96 372Q200 354 320 362T544 372L560 400H80z"/><g transform="translate(160 352)"><path fill="#8c5637" d="M-30 0C-34-44-10-56 14-56L30-78L56-74L64-48Q60-36 44-38L30-30L28 0Z"/><path fill="#e8d5bd" d="M48-52q16-4 17 6q-4 10-16 8z"/><path fill="#f3ead8" d="M28-76q-14-6-12-20q4 10 16 12zM52-74q12-4 14-18q-10 6-18 10z"/><circle cx="46" cy="-60" r="2.500" fill="#111"/></g><g transform="translate(960 0) scale(-1 1)">${donkey(462,362,1.050)}</g>${fig(238,378,1.750,M,W,{kneel:1,halo:1})}${fig(412,380,1.750,J,'#d8c49a',{flip:1,staff:1,halo:1,beard:'#3a2318',k:1})}${manger(322,382,1.150)}${star4(320,42,30)}`],
+['Good news for shepherds','The first people told are not rulers but workers on a night shift. An angel appears, then a whole army of angels praising God. The shepherds run to Bethlehem and find it exactly as they were told.','Don’t be afraid, for behold, I bring you good news of great joy which will be to all the people.','Luke 2:10',
+`${sky('#0d2560','#4576c4')}<circle cx="320" cy="95" r="230" fill="url(#gl)" opacity=".7"/><path fill="#fff" opacity=".13" d="M320 60L60 400h170zM320 60L250 400h140zM320 60L580 400H410z"/>${angel(130,140,.8)}${angel(510,140,.8,1)}${angel(222,96,.55)}${angel(420,96,.55,1)}${angel(320,196,1.450)}${hill(285,'#24457f',20)}${town(20,292,.45)}${hill(325,'#17305f',16)}${sheep(70,346,1)}${sheep(585,350,1.100,1)}${sheep(520,330,.8)}${fig(165,382,1.550,'#7a4b2b','#c9a36b',{staff:1,beard:'#2a1a12',k:2})}${fig(478,384,1.550,'#56683f','#d9d0bd',{flip:1,staff:1,beard:'#8b8b8b',k:1})}${fig(250,386,1.350,'#94533a','#e0c08a',{kneel:1,k:1})}<circle cx="345" cy="362" r="60" fill="url(#gl)" opacity=".8"/><path stroke="#4a2c1a" stroke-width="7" stroke-linecap="round" d="M322 378l46-10M368 378l-46-10"/><path fill="#ff8a3c" d="M326 370C322 346 340 344 342 324C358 340 368 350 362 370Z"/><path fill="#ffe08a" d="M334 370C333 356 343 354 345 342C353 352 357 360 354 370Z"/>${sheep(415,384,1.150)}${sheep(82,390,1.250)}`],
+['Wise men follow a star','Scholars from the east travel far because they have seen a new king’s star. They ask King Herod where to look, then bow to a small child, with gold, frankincense and myrrh. Warned in a dream, the family then escapes Herod by fleeing to Egypt.','When they saw the star, they rejoiced with exceedingly great joy.','Matthew 2:10',
+`${sky('#0a1c4c','#3a4f9c',80)}<path fill="#ffe9b0" opacity=".18" d="M520 70L455 262h130z"/>${star4(520,74,58)}<path fill="#3e4f8c" d="M0 262Q120 200 260 250T640 240V400H0z"/>${town(425,258,.8)}<path fill="#5c5f96" d="M0 300Q180 236 350 290T640 278V400H0z"/><path fill="#7d76a6" d="M0 372Q150 330 330 358T640 340V400H0z"/><path fill="#0003" d="M0 372Q150 330 330 358Q200 360 120 400H0z"/>${[[90,366,'#d3213a','#5a2a80','#ffd36b',2,'#1c1410'],[265,366,'#2f6fd6','#a4243b','#fff',0,'#8f8f8f'],[440,362,'#e2a93b','#1f6a5c','#ffd36b',1,'#3a2318']].map(([x,y,g,r,v,k,b])=>`<ellipse cx="${x}" cy="${y}" rx="70" ry="8" fill="#0004"/>`+camel(x,y,1.500,g)+fig(x-4,y-128,1.050,r,v,{kneel:1,crown:1,beard:b,k,gift:`<path fill="#ffd36b" d="M22-50h14v12H22z"/><path fill="#b98526" d="M22-50h14v4H22z"/>`})).join('')}`],
+['A light for every nation','Forty days later Mary and Joseph bring Jesus to the temple in Jerusalem. Old Simeon, who has waited his whole life for this, takes the child in his arms and sees what Christmas means for the world.','My eyes have seen your salvation … a light for revelation to the nations.','Luke 2:30, 32',
+`<path fill="#6d5a3c" d="M0 0h640v400H0z"/><path fill="#8b744c" d="M0 0h640v316H0z"/><path fill="#1a356f" d="M250 316V120a70 70 0 01140 0v196z"/><path fill="#ffe9b0" opacity=".85" d="M262 316V122a58 58 0 01116 0v194z"/><path fill="#fff8e0" opacity=".35" d="M262 100L90 400h460L378 100z"/>${[30,150,430,550].map(x=>`<path fill="#d9c69a" d="M${x} 40h60v280h-60z"/><path fill="#a58c5b" d="M${x+38} 40h22v280h-22z"/><path stroke="#b89f6c" stroke-width="2" d="M${x+12} 40v280M${x+25} 40v280"/><path fill="#ecdcb4" d="M${x-10} 24h80v22h-80zM${x-10} 306h80v18h-80z"/>`).join('')}<path fill="#ecdcb4" d="M0 0h640v26H0z"/><path fill="#c7b17e" d="M0 324h640v76H0z"/><path stroke="#a58c5b" stroke-width="2" d="M0 350h640M120 324L60 400M260 324l-24 76M400 324l24 76M540 324l50 76"/><ellipse cx="320" cy="384" rx="230" ry="10" fill="#0003"/>${fig(260,384,2.200,'#f3ead8','#fff',{beard:'#f2f2f2',k:3,sash:'#d3213a'})}${baby(318,272,1.300)}${fig(418,384,2,M,W,{flip:1,halo:1})}${fig(520,386,2.100,J,'#d8c49a',{flip:1,halo:1,beard:'#3a2318',k:1})}${fig(120,386,1.900,'#5d4a7d','#cfd6e6',{k:1})}`]];
+// ---- snow ledges
+const cap=(w,h,ice)=>{let d=`M0 ${h*.5}Q${w*.02} ${h*.12} ${w*.08} ${h*.2}`,x=w*.08;while(x<w*.9){const s=w*(.09+R()*.07);d+=`Q${x+s/2} ${h*(-.04+R()*.18)} ${x+s} ${h*(.14+R()*.12)}`;x+=s}d+=`Q${w} ${h*.1} ${w} ${h*.5}`;x=w;while(x>0){const s=18+R()*34,e=Math.max(0,x-s),dr=h*(.52+R()*(ice?.4:.2));d+=`C${x-2} ${dr} ${e+s*.35} ${dr} ${e} ${h*.5}`;x=e}return `<svg class="${ice?'cap':'sill'}" viewBox="0 0 ${w} ${h}" preserveAspectRatio="none" aria-hidden="true"><path fill="#9dbbe6" transform="translate(0 3)" d="${d}Z"/><path fill="#f5f9ff" d="${d}Z"/></svg>`};
+$('#scenes').innerHTML=S.map(([h,p,q,c,a])=>`<div class="sc"><figure><svg viewBox="0 0 640 400" role="img" aria-label="Illustration: ${h}">${a}</svg>${cap(700,58,1)}${cap(700,34,0)}</figure><div class="t"><h3>${h}</h3><p>${p}</p><blockquote>${q}<cite>${c}</cite></blockquote></div></div>`).join('');
+
+// ---- twelve stories
+const bg=c=>`<path fill="${c}" d="M0 0h100v100H0z"/>`,ln=(d,c='#fff',w=4)=>`<path d="${d}" stroke="${c}" stroke-width="${w}" fill="none" stroke-linecap="round" stroke-linejoin="round"/>`,f=(d,c)=>`<path d="${d}" fill="${c}"/>`;
+const T=[
+['Creation','Genesis 1','God speaks, and light, sea, land and life begin. John opens his Gospel here: the Word who made everything is Jesus.',bg('#0d2560')+f('M0 0h50v100H0z','#2f6fd6')+`<circle cx="30" cy="34" r="13" fill="#ffd36b"/>`+rng(8,i=>`<path transform="rotate(${i*45} 30 34)" d="M30 16v-7" stroke="#ffd36b" stroke-width="4"/>`)+f('M74 20a15 15 0 1010 26a13 13 0 01-10-26z','#fff')+f('M0 66Q25 56 50 66T100 66V100H0z','#1f8a6a')+f('M0 80Q25 72 50 80T100 80V100H0z','#0f5f7a')],
+['Adam and Eve','Genesis 3','They turn from God and lose the garden. Even then he promises a child of Eve who will crush the serpent.',bg('#1f6a4c')+f('M44 95Q48 70 46 45h9Q53 70 58 95z','#6b4226')+f('M50 6C20 6 10 30 22 46C30 62 70 62 78 46C90 30 80 6 50 6z','#2f9a63')+`<circle cx="33" cy="34" r="6" fill="#d3213a"/><circle cx="62" cy="24" r="6" fill="#d3213a"/><circle cx="66" cy="45" r="6" fill="#d3213a"/>`+ln('M36 90C70 88 68 76 48 76S40 62 60 60','#ffd36b',6)+`<circle cx="63" cy="60" r="5" fill="#ffd36b"/>`],
+['Noah’s ark','Genesis 6 to 9','Floodwater covers the earth, but God carries one family to safety and sets a rainbow as his promise.',bg('#3b66b5')+['#d3213a','#ffb03b','#ffe08a','#4fbf7b'].map((c,i)=>`<circle cx="50" cy="62" r="${44-i*6}" fill="none" stroke="${c}" stroke-width="6"/>`).join('')+f('M16 58h68Q80 82 66 84H34Q20 82 16 58z','#8a5a34')+f('M32 58V44h36v14z','#b98a5a')+f('M27 46L50 32L73 46z','#5b3620')+f('M0 78Q12 70 25 78T50 78T75 78T100 78V100H0z','#0d3f86')],
+['Abraham’s stars','Genesis 12 to 22','An old man with no children is told his family will outnumber the stars and bless every nation. Jesus is born in that line.',bg('#0b1f52')+rng(26,()=>`<circle cx="${R()*100}" cy="${R()*62}" r="${1+R()*2}" fill="#fff"/>`)+f('M0 74Q50 60 100 76V100H0z','#b98a5a')+f('M52 78L72 48L94 78z','#e9d3a5')+f('M66 78L72 56L79 78z','#6b4226')+fig(32,84,.42,'#a4243b','#fff',{beard:'#eee',staff:1})],
+['Jacob’s ladder','Genesis 28','Running from home, Jacob dreams of a stairway joining earth and heaven. Jesus later says he is that meeting place (John 1:51).',bg('#22408a')+f('M30 0h44L88 100H12z','#ffe9b055')+ln('M38 96L46 2M66 96L58 2','#ffd98a',5)+ln('M39 84h26M41 68h22M42 53h17M44 38h14M45 24h11','#ffd98a',4)+angel(24,58,.28)+angel(80,40,.24,1)],
+['Joseph’s coat','Genesis 37 to 50','Sold by jealous brothers, Joseph forgives and feeds them. What was meant for evil, God used to save many.',bg('#5a2a62')+f('M36 18h28L92 40L82 54L70 46V88H30V46L18 54L8 40z','#ffd36b')+f('M38 18h8v70h-8z','#d3213a')+f('M46 18h8v70h-8z','#2f6fd6')+f('M54 18h8v70h-8z','#2f9a63')+f('M14 34l8-6 9 14-8 8zM86 34l-8-6-9 14 8 8z','#d3213a')+f('M40 16q10 12 20 0z','#5a2a62')],
+['Moses and the sea','Exodus 14','God frees his people from slavery and opens a dry road through the water. Jesus leads a greater rescue.',bg('#f0b65a')+f('M0 12Q34 10 34 44Q30 74 40 100H0z','#1c5fae')+f('M100 12Q66 10 66 44Q70 74 60 100H100z','#1c5fae')+ln('M6 20Q28 18 27 48Q24 76 32 98M94 20Q72 18 73 48Q76 76 68 98','#bfe0ff',4)+f('M40 100Q50 60 60 100z','#d9b27a')+fig(48,94,.55,'#a4243b','#fff',{beard:'#eee',staff:1})],
+['David the shepherd','1 Samuel 16 and 17','The youngest son, forgotten in the fields, becomes Israel’s great king. Jesus is called the Son of David.',bg('#1d4f8f')+f('M0 76Q50 64 100 78V100H0z','#2f9a63')+f('M26 80C14 50 20 24 40 18L42 28C30 36 30 56 38 76H66C74 56 74 36 62 28L64 18C84 24 88 50 76 80z','#ffd36b')+ln('M42 30V74M49 30V74M56 30V74M62 30V74','#fff',1.800)+f('M36 26h32v6H36z','#c98a1e')],
+['Jonah and the fish','Jonah 1 to 4','Three days in the deep, then life again. Jesus used this as a sign of his own death and resurrection (Matthew 12:40).',bg('#0f4c86')+f('M0 0h100v26Q88 20 75 26T50 26T25 26T0 26z','#8fc3ee')+f('M10 58C14 34 54 32 70 52L90 38Q88 56 92 74L72 64C54 84 16 82 10 58z','#0a2a57')+f('M12 62Q34 72 62 66Q40 82 20 74z','#d8e8fb')+`<circle cx="26" cy="54" r="3" fill="#fff"/>`+ln('M38 36Q36 24 28 24M38 36Q40 22 48 24','#fff',3)],
+['Daniel and the lions','Daniel 6','Thrown to lions for praying, Daniel is kept safe through the night. God is stronger than any king.',bg('#3a2f55')+`<circle cx="50" cy="54" r="38" fill="#9a5a22"/>`+rng(14,i=>`<circle cx="${50+37*Math.cos(i*.4488)}" cy="${54+37*Math.sin(i*.4488)}" r="9" fill="#9a5a22"/>`)+`<circle cx="50" cy="54" r="25" fill="#e8b25a"/><circle cx="30" cy="34" r="7" fill="#e8b25a"/><circle cx="70" cy="34" r="7" fill="#e8b25a"/>`+ln('M37 50q4 4 8 0M55 50q4 4 8 0','#3b2417',3)+f('M44 58h12l-6 7z','#3b2417')+ln('M50 65q-6 8-11 3M50 65q6 8 11 3','#3b2417',2.500)],
+['Isaiah’s light','Isaiah 9','Seven centuries before Bethlehem, a prophet tells people in darkness that a child will be born, the Prince of Peace.',bg('#081740')+star4(50,40,40)+f('M0 80Q50 68 100 80V100H0z','#5c84c4')+town(14,86,.3)],
+['The cross and empty tomb','Luke 23 and 24','The baby grew up, taught, healed, died for our sins and rose on the third day. This is why Christmas is good news.',bg('#f39a5a')+f('M0 0h100v40H0z','#d3213a88')+`<circle cx="50" cy="56" r="42" fill="url(#gl)"/>`+f('M0 70Q24 40 50 50T100 62V100H0z','#2b3f73')+ln('M50 12V52M38 24h24','#3b2417',5)+f('M30 94V80a16 16 0 0132 0v14z','#fff3c9')+`<circle cx="74" cy="82" r="13" fill="#9fb0d6"/><circle cx="74" cy="82" r="13" fill="none" stroke="#6f82b3" stroke-width="3"/>`]];
+const orb=(a,i)=>`<svg viewBox="0 -10 100 112" aria-hidden="true"><path fill="#e2a93b" d="M42-9h16v12H42z"/><clipPath id="o${i}"><circle cx="50" cy="51" r="47"/></clipPath><g clip-path="url(#o${i})">${a}</g><circle cx="50" cy="51" r="47" fill="none" stroke="#ffe3a0" stroke-width="4"/><path stroke="#fff" stroke-opacity=".7" stroke-width="5" stroke-linecap="round" fill="none" d="M15 34Q22 18 37 13"/></svg>`;
+$('#list').innerHTML=T.map(([h,r,p,a],i)=>`<article id="s${i}">${orb(a,'l'+i)}<div><h3>${h}</h3><small>${r}</small><p>${p}</p></div></article>`).join('');
+const pos=[[50,24],[40,37],[60,38],[33,51],[51,51],[69,52],[27,65.5],[46,65],[65,65.5],[22,80],[50,80],[78,80]],jt=$('#jesse');
+jt.insertAdjacentHTML('beforeend',pos.map(([x,y],i)=>{const k=11-i;return `<button class="orn" id="or${k}" style="left:${x}%;top:${y}%" aria-label="${T[k][0]}, ${T[k][1]}" title="${T[k][0]}">${orb(T[k][3],'t'+k)}</button>`}).join(''));
+const pick=(k,go)=>{document.querySelectorAll('.on').forEach(e=>e.classList.remove('on'));$('#s'+k).classList.add('on');$('#or'+k).classList.add('on');if(go)$('#s'+k).scrollIntoView({block:'center',behavior:calm?'auto':'smooth'})};
+T.forEach((_,k)=>{$('#or'+k).onclick=()=>pick(k,1)});
+
+// ---- Advent
+const now=new Date(),y=now.getFullYear(),xm=new Date(y,11,25),day=864e5,td=new Date(y,now.getMonth(),now.getDate()),left=Math.round((xm-td)/day),a4=new Date(y,11,25-(xm.getDay()||7));
+const season=td>=new Date(y,a4.getMonth(),a4.getDate()-21)&&left>0,litn=season?Math.min(4,Math.floor(Math.round((td-a4)/day+21)/7)+1):5;
+$('#count').textContent=left==0?'Today is Christmas Day.':left>0?`${left} ${left==1?'day':'days'} until Christmas Day`:'Merry Christmas';
+$('#advNote').textContent=(season?`So far this year ${litn==1?'one candle is':litn+' candles are'} lit, and the white one waits for Christmas Day. `:'')+'Tap a candle to light it or put it out.';
+$('#cand').innerHTML=[['Hope','#5b3a9c','The prophets waited for the promised King.'],['Peace','#5b3a9c','He is called the Prince of Peace.'],['Joy','#e58bb0','Good news of great joy for all people.'],['Love','#5b3a9c','God so loved the world that he gave his Son.'],['Christ','#fdfdff','Jesus said: I am the light of the world (John 8:12).']].map(([n,c,p],i)=>`<div><button id="c${i}" class="${i<litn?'':'off'}" aria-pressed="${i<litn}" aria-label="${n} candle"><svg viewBox="0 0 120 250"><g class="fl"><circle cx="60" cy="56" r="58" fill="url(#gl)"/><path fill="#ffb03b" d="M60 22C76 46 74 76 60 76S44 46 60 22Z"/><path fill="#fff6d8" d="M60 42C68 56 67 73 60 73S52 56 60 42Z"/></g><path stroke="#2a1710" stroke-width="3" d="M60 72v16"/><path fill="${c}" d="M40 90q20-8 40 0V222H40z"/><path fill="#0003" d="M66 87q8 1 14 3V222H66z"/><path fill="#fff" opacity=".55" d="M40 90q20-8 40 0q-3 8-6 18q-4-8-8-12q-6 12-10 2q-6 4-8 14q-4-10-8-22z"/>${rng(15,k=>`<path fill="${k%2?'#1f6a4c':'#2f8a5e'}" transform="translate(${8+k*7.400} ${222+(k%3)*6}) rotate(${-60+k*9})" d="M0-15Q9-7 5 0Q9 8 0 17Q-9 8-5 0Q-9-7 0-15Z"/>`)}<g fill="#ff4d63"><circle cx="54" cy="224" r="6"/><circle cx="65" cy="227" r="6"/><circle cx="58" cy="234" r="6"/></g></svg></button><h3>${n}</h3><p>${p}</p></div>`).join('');
+for(let i=0;i<5;i++)$('#c'+i).onclick=e=>{const b=e.currentTarget,o=b.classList.toggle('off');b.setAttribute('aria-pressed',!o)};
+
+// ---- symbols
+$('#sym').innerHTML=[
+['The star','It led the wise men to Jesus, so it goes at the top of the tree.',star4(50,40,34)],
+['The evergreen','A tree that stays green through winter became a sign of everlasting life in Christ.',f('M44 84h12v14H44z','#7a4a2b')+f('M50 4L70 34H60L80 60H68L90 88H10L32 60H20L40 34H30z','#1f7a52')+f('M50 4L70 34H60L80 60H68L90 88H56z','#14573c')+f('M50 4L63 24q-7-5-13 0q-7-6-13 0zM40 34q-6 8-13 17q9-4 14 1q8-7 16 0q8-6 14-1L60 34z','#f5f9ff')],
+['The gifts','They recall the wise men’s treasures, and God’s greatest gift, his Son.',f('M14 44h72v50H14z','#d3213a')+f('M62 44h24v50H62z','#a3142a')+f('M8 32h84v16H8z','#e8384f')+f('M43 32h14v62H43z','#fff')+f('M50 32C30 34 18 22 28 12C40 6 48 20 50 32C52 20 60 6 72 12C82 22 70 34 50 32z','#fff')+f('M46 29C36 28 28 22 33 17C39 15 44 22 46 29zM54 29C64 28 72 22 67 17C61 15 56 22 54 29z','#c3d8f5')],
+['The wreath','A circle has no beginning and no end, like the love of God.',rng(26,i=>`<path fill="${i%2?'#1f6a4c':'#2f8a5e'}" transform="rotate(${i*13.850} 50 50) translate(50 16) rotate(62)" d="M0-14Q10 0 0 14Q-10 0 0-14Z"/>`)+rng(7,i=>`<circle cx="${50+34*Math.cos(i*.9-.3)}" cy="${50+34*Math.sin(i*.9-.3)}" r="4" fill="#ff4d63"/>`)+f('M50 82C34 70 26 78 28 88C36 94 46 90 50 84C54 90 64 94 72 88C74 78 66 70 50 82zM46 84l-8 16 9-3 3-11 3 11 9 3-8-16z','#d3213a')],
+['The holly','Sharp leaves and red berries are taken as a reminder of the crown of thorns and the blood of Christ.',f('M52 56Q46 48 38 50Q36 40 26 40Q22 30 8 28Q10 42 18 48Q18 58 28 60Q34 68 52 56z','#2f8a5e')+f('M48 56Q54 48 62 50Q64 40 74 40Q78 30 92 28Q90 42 82 48Q82 58 72 60Q66 68 48 56z','#1f6a4c')+ln('M50 56L16 34M50 56L84 34','#bfe6cf',1.500)+`<g fill="#e8384f"><circle cx="42" cy="66" r="9"/><circle cx="59" cy="65" r="9"/><circle cx="51" cy="79" r="9"/></g><g fill="#fff"><circle cx="39" cy="63" r="2"/><circle cx="56" cy="62" r="2"/><circle cx="48" cy="76" r="2"/></g>`],
+['The bells','Churches ring them to announce news to a whole town, as the angels did to the shepherds.',`<circle cx="50" cy="84" r="8" fill="#b98526"/>`+f('M50 14C28 14 30 46 24 62Q20 74 12 80H88Q80 74 76 62C70 46 72 14 50 14z','#ffd36b')+f('M56 15C72 18 70 46 76 62Q80 74 88 80H64C66 56 66 30 56 15z','#d99f35')+f('M50 14C34 2 22 8 24 18C34 22 44 20 50 15C56 20 66 22 76 18C78 8 66 2 50 14z','#d3213a')]
+].map(([h,p,a])=>`<div><svg viewBox="0 0 100 104" aria-hidden="true" overflow="visible">${a}</svg><h3>${h}</h3><p>${p}</p></div>`).join('');
+
+// ---- snowfall
+{const cv=$('#snow'),c=cv.getContext('2d'),amt=[['steady',1],['blizzard',2.800],['gentle',.4],['off',0]];let W,H,D,fl=[],m=0,wind=0,tw=0,last=0,id=0;
+const spr=[0,1,2].map(v=>{const s=document.createElement('canvas');s.width=s.height=64;const x=s.getContext('2d');x.translate(32,32);x.strokeStyle='#fff';x.lineWidth=v==1?3.500:2.800;x.lineCap='round';for(let i=0;i<6;i++){x.rotate(Math.PI/3);x.beginPath();x.moveTo(0,0);x.lineTo(0,-28);for(const q of v?[12,20]:[17]){const l=v==2?6:8;x.moveTo(0,-q);x.lineTo(-l,-q-l*.8);x.moveTo(0,-q);x.lineTo(l,-q-l*.8)}x.stroke()}return s});
+const soft=document.createElement('canvas');soft.width=soft.height=32;{const x=soft.getContext('2d'),g=x.createRadialGradient(16,16,0,16,16,16);g.addColorStop(0,'#fff');g.addColorStop(.45,'#ffffffd0');g.addColorStop(1,'#fff0');x.fillStyle=g;x.fillRect(0,0,32,32)}
+const mk=()=>{const z=Math.random()**2;return{x:Math.random()*W,y:Math.random()*H,z,r:1.300+z*4,cr:Math.random()<.13+z*.2,v:22+z*62,p:Math.random()*7,a:Math.random()*7,k:Math.random()*3|0}};
+const fill=()=>{fl=Array.from({length:Math.min(900,W*H/4000*amt[m][1])|0},mk)};
+const size=()=>{const w=innerWidth,h=innerHeight;if(w===W&&Math.abs(h-H)<120)return;D=Math.min(devicePixelRatio||1,1.500);W=w;H=h;cv.width=W*D;cv.height=H*D;fill();if(calm)draw(0)};
+function draw(dt){c.setTransform(D,0,0,D,0,0);c.clearRect(0,0,W,H);wind+=(tw-wind)*.02;const gust=(m==1?70:8)+wind;for(const o of fl){o.p+=dt*(.7+o.z);o.y+=o.v*dt*(m==1?1.700:1);o.x+=(Math.sin(o.p)*12+gust*(.4+o.z))*dt;o.a+=dt*.5;if(o.y>H+20){o.y=-20;o.x=Math.random()*W}if(o.x>W+20)o.x=-20;else if(o.x<-20)o.x=W+20;c.globalAlpha=.5+o.z*.45;if(o.cr){const s=9+o.z*17;c.save();c.translate(o.x,o.y);c.rotate(o.a);c.drawImage(spr[o.k],-s/2,-s/2,s,s);c.restore()}else c.drawImage(soft,o.x-o.r,o.y-o.r,o.r*2,o.r*2)}}
+const loop=t=>{draw(Math.min(.05,(t-last)/1000));last=t;id=fl.length?requestAnimationFrame(loop):0};
+addEventListener('resize',size);addEventListener('pointermove',e=>{tw=(e.clientX/W-.5)*70});size();if(!calm)id=requestAnimationFrame(loop);
+$('#flakes').onclick=()=>{m=(m+1)%4;$('#flakes').textContent='Snow: '+amt[m][0];fill();if(calm)draw(0);else if(!id)id=requestAnimationFrame(loop)}}
+
+// ---- Silent Night (Gruber, 1818) as a music box
+{let ac=null,tm=0;const b=$('#song'),F={C:0,D:2,E:4,F:5,G:7,A:9,B:11},v='A4 A2 c3 B1 A2 G3 A1 G2 E6 ',s='G3 A1 G2 E6 G3 A1 G2 E6 d4 d2 B6 c4 c2 G6 '+v+v+'d4 d2 f3 d1 B2 c6 e6 c2 G2 E2 G3 F1 D2 C9',bass=['C','C','C','C','G','G','C','C','F','F','C','C','F','F','C','C','G','G','C','C','C','G','C'];
+const stop=()=>{clearTimeout(tm);if(ac)ac.close();ac=null;b.textContent='Play Silent Night';b.setAttribute('aria-pressed',false)};
+b.onclick=()=>{if(ac)return stop();const X=window.AudioContext||window.webkitAudioContext;if(!X){b.textContent='Sound is not available';return}ac=new X();const out=ac.createGain();out.gain.value=.32;out.connect(ac.destination);const u=.3;let t=ac.currentTime+.15;const t0=t;
+ const ring=(f,t,l,g)=>[[1,1],[2,.35],[4,.12]].forEach(([h,q])=>{const o=ac.createOscillator(),e=ac.createGain();o.frequency.value=f*h;e.gain.setValueAtTime(0,t);e.gain.linearRampToValueAtTime(g*q,t+.012);e.gain.exponentialRampToValueAtTime(.0008,t+l);o.connect(e);e.connect(out);o.start(t);o.stop(t+l+.05)});
+ const hz=(n,o)=>261.630*2**(F[n]/12+o);
+ s.trim().split(/\s+/).forEach(n=>{const k=n[0],l=+n[1],up=k>'Z';ring(hz(k.toUpperCase(),up?1:0),t,l*u+1.200,.5);t+=l*u});
+ bass.forEach((n,i)=>[0,4,7].forEach((a,j)=>ring(hz(n,-1)*2**(a/12),t0+(i*6+j*2)*u,1.900,.16)));
+ b.textContent='Stop the music';b.setAttribute('aria-pressed',true);tm=setTimeout(stop,(t-ac.currentTime+1.500)*1000)}}
+}</script></body></html>
