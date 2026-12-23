@@ -26,3 +26,4 @@ jobs:
           sleep 20
           python3 scripts/indexnow.py || true
           curl -sI https://the-christmas-story.pages.dev/ | grep -iE '^HTTP|robots' || true
+          curl -si https://the-christmas-story.pages.dev/google13f81f5b77a20a46.html | grep -iE '^HTTP|google-site' || true
