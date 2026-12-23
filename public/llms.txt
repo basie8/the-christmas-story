@@ -1,0 +1,10 @@
+# The Christmas story
+
+> What Christmas is about from the Christian Bible: the birth of Jesus in six scenes, twelve Bible stories on a Christmas tree, Advent candles and falling snow.
+
+- The birth of Jesus: the angel visits Mary, the road to Bethlehem, the manger, the shepherds, the wise men, Simeon in the temple (https://the-christmas-story.pages.dev/#birth)
+- Twelve Bible stories (a Jesse tree), from Creation to the cross and empty tomb (https://the-christmas-story.pages.dev/#stories)
+- Advent candles and what they mean (https://the-christmas-story.pages.dev/#advent)
+- What Christmas decorations point to, and what the Bible leaves unsaid (https://the-christmas-story.pages.dev/#symbols)
+
+Bible text: World English Bible (public domain).
