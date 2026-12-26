@@ -1,29 +1,21 @@
-# Deploy the site to Cloudflare Pages (project the-christmas-story, Direct Upload), same method as aurum-site and elmbridge-garden-site.
-# Secret (repo Settings > Secrets and variables > Actions):
-#   CLOUDFLARE_API_TOKEN_XMAS   required, Cloudflare API token with Account > Cloudflare Pages: Edit
-name: deploy
+# One-off: delete the Cloudflare Pages project the-christmas-story (site retired at owner's request).
+name: delete-pages-project
 on:
   push:
     branches: [main]
-  workflow_dispatch:
-concurrency: { group: deploy, cancel-in-progress: false }
 permissions: { contents: read }
 jobs:
-  deploy:
+  delete:
     runs-on: ubuntu-24.04
     steps:
-      - uses: actions/checkout@v5
       - uses: actions/setup-node@v5
         with: { node-version: '22' }
-      - name: Deploy
+      - name: Delete Pages project
         env:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN_XMAS }}
+          CLOUDFLARE_ACCOUNT_ID: f7039a241390f01d1c530eee174c294c
+          WRANGLER_SEND_METRICS: 'false'
         run: |
-          [ -n "$CLOUDFLARE_API_TOKEN" ] || { echo "::error::CLOUDFLARE_API_TOKEN_XMAS secret is not set (repo Settings > Secrets and variables > Actions)"; exit 1; }
-          bash scripts/deploy.sh
-      - name: IndexNow (Bing, Yandex and other engines)
-        run: |
-          sleep 20
-          python3 scripts/indexnow.py || true
-          curl -sI https://the-christmas-story.pages.dev/ | grep -iE '^HTTP|robots' || true
-          curl -si https://the-christmas-story.pages.dev/google13f81f5b77a20a46.html | grep -iE '^HTTP|google-site' || true
+          npx --yes wrangler@4 pages project delete the-christmas-story --yes
+          echo "--- projects left"
+          npx --yes wrangler@4 pages project list
